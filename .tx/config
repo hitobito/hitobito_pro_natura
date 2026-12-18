@@ -1,12 +1,12 @@
 [main]
 host = https://www.transifex.com
 
-[o:hitobito:p:hitobito_pro_natura:r:models-pro_natura]
+[o:hitobito:p:hitobito_pro_natura:r:0ec80ed78b40f7d385a273a7e1b8d210]
 file_filter = config/locales/models.pro_natura.<lang>.yml
 source_file = config/locales/models.pro_natura.de.yml
 source_lang = de
 
-[o:hitobito:p:hitobito_pro_natura:r:views-pro_natura]
+[o:hitobito:p:hitobito_pro_natura:r:1e6e2b1c0f4cc3e4acc340f80754c596]
 file_filter = config/locales/views.pro_natura.<lang>.yml
 source_file = config/locales/views.pro_natura.de.yml
 source_lang = de
