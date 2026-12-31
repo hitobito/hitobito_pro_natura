@@ -73,5 +73,7 @@ de:
       person:
         language: Sprache
         adress_nummer: Adress-Nummer
+        genders:
+          _nil: divers
   delayed_job:
     export/mutations_export_job: Mutationen-Export
