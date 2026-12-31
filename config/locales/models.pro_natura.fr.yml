@@ -83,5 +83,7 @@ fr:
       person:
         language: Langue
         adress_nummer: Numéro d'adresse
+        genders:
+          _nil: divers
   delayed_job:
     export/mutations_export_job: Exportation des mutations
